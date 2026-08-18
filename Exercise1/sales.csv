@@ -1,0 +1,11 @@
+﻿Product,Category,Quantity,Price (₹),Region
+Laptop,Electronics,5,"55,000",South
+Mobile,Electronics,10,"20,000",North
+Keyboard,Accessories,15,"1,500",South
+Mouse,Accessories,20,800,East
+Monitor,Electronics,8,"12,000",West
+Printer,Electronics,4,"15,000",South
+Headphones,Accessories,12,"2,500",North
+Webcam,Electronics,7,"3,500",East
+Tablet,Electronics,6,"18,000",West
+Speaker,Accessories,9,"4,000",South
